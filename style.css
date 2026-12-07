@@ -1,0 +1,39 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, "Microsoft YaHei", sans-serif;
+  color: #172231;
+  background: #f3f6fa;
+}
+
+body { margin: 0; padding: clamp(1rem, 8vw, 5rem) 1rem; }
+
+main {
+  max-width: 32rem;
+  margin: auto;
+  padding: clamp(1.25rem, 5vw, 2.5rem);
+  background: white;
+  border: 1px solid #d2dce8;
+  border-radius: 1rem;
+}
+
+h1 { margin: 0 0 0.75rem; font-size: clamp(1.5rem, 5vw, 2rem); }
+p { line-height: 1.65; }
+form { display: grid; gap: 0.55rem; margin-top: 1.6rem; }
+label { font-weight: 600; }
+label:not(:first-child) { margin-top: 0.45rem; }
+small { color: #4c5a6f; }
+
+input, button {
+  box-sizing: border-box;
+  min-height: 2.75rem;
+  width: 100%;
+  padding: 0.55rem 0.75rem;
+  border-radius: 0.4rem;
+  font: inherit;
+}
+
+input { border: 1px solid #77869a; }
+button { margin-top: 0.6rem; border: 0; background: #2458a6; color: white; }
+button:disabled { background: #526174; }
+:focus-visible { outline: 3px solid #1a64bc; outline-offset: 3px; }
+#status { margin-bottom: 0; color: #33455d; }

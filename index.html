@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>舞者文件夹授权</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./picker.js"></script>
+</head>
+<body>
+  <main>
+    <h1>舞者文件夹授权</h1>
+    <p>用你的 Google 主账号登录，在选择器中只选中「舞者」文件夹。</p>
+    <form id="picker-form">
+      <label for="api-key">Google Picker API 密钥</label>
+      <input id="api-key" type="password" required autocomplete="off" spellcheck="false">
+      <label for="folder-id">目标文件夹 ID</label>
+      <input id="folder-id" required autocomplete="off" spellcheck="false"
+        aria-describedby="folder-help" pattern="[A-Za-z0-9_-]+">
+      <small id="folder-help">填写 Google Drive 文件夹链接中 /folders/ 后的 ID。</small>
+      <button id="open-picker" type="submit" disabled>打开 Google Picker</button>
+    </form>
+    <p id="status" role="status" aria-live="polite">正在加载 Google 选择器…</p>
+  </main>
+</body>
+</html>
